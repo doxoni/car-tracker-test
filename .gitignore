@@ -66,6 +66,7 @@ bot_status.json
 bot_off.off
 *.off
 telegram-webapp-session
+tg_clean/
 
 # Render
 render_key.txt

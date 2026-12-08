@@ -453,7 +453,12 @@ def main() -> int:
     args = parser.parse_args()
 
     app = create_app()
+
     with app.app_context():
+        from app.db_schema import ensure_schema
+        ensure_schema(app)
+        db.create_all()
+
         user = _pick_user(args.user_id)
         if user is None:
             return 1
